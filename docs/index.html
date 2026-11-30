@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antigravity Themes — Animated ASCII Wallpapers &amp; Full-Window Themes for Google Antigravity 2.0</title>
+  <meta name="description" content="MIT open-source, 100% client-native animated ASCII wallpapers and full-window themes for Google Antigravity 2.0. Zero background daemons, zero local debug ports, zero main-process patches, and zero network requests.">
+  <meta property="og:title" content="Antigravity Themes">
+  <meta property="og:description" content="Animated ASCII wallpapers &amp; full-window themes for Google Antigravity 2.0 — standalone, native, and hover-to-animate.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/akelabs/antigravity-themes/main/assets/social-preview.png">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cdefs%3E%3ClinearGradient id='fg1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2338BDF8'/%3E%3Cstop offset='100%25' stop-color='%23A855F7'/%3E%3C/linearGradient%3E%3ClinearGradient id='fg2' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23F472B6'/%3E%3Cstop offset='100%25' stop-color='%23FBBF24'/%3E%3C/linearGradient%3E%3ClinearGradient id='fg3' x1='0%25' y1='0%25' x2='0%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%232DD4BF'/%3E%3Cstop offset='100%25' stop-color='%2360A5FA'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='20' height='20' rx='5' fill='%230B0B0F'/%3E%3Cellipse cx='10' cy='10' rx='7' ry='3.8' transform='rotate(-35 10 10)' fill='url(%23fg1)' fill-opacity='0.16' stroke='url(%23fg1)' stroke-width='1.6'/%3E%3Cellipse cx='10' cy='10' rx='7' ry='3.8' transform='rotate(35 10 10)' fill='url(%23fg2)' fill-opacity='0.16' stroke='url(%23fg2)' stroke-width='1.6'/%3E%3Cellipse cx='10' cy='10' rx='3.8' ry='7' fill='none' stroke='url(%23fg3)' stroke-width='1.45'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="site-nav">
+    <div class="container site-nav-inner">
+      <a class="brand" href="#top" aria-label="Antigravity Themes Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <defs>
+              <linearGradient id="nav-ribbon-g1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#38BDF8"/>
+                <stop offset="100%" stop-color="#A855F7"/>
+              </linearGradient>
+              <linearGradient id="nav-ribbon-g2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F472B6"/>
+                <stop offset="100%" stop-color="#FBBF24"/>
+              </linearGradient>
+              <linearGradient id="nav-ribbon-g3" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#2DD4BF"/>
+                <stop offset="100%" stop-color="#60A5FA"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="10" cy="10" rx="7" ry="3.8" transform="rotate(-35 10 10)" fill="url(#nav-ribbon-g1)" fill-opacity="0.16" stroke="url(#nav-ribbon-g1)" stroke-width="1.6"/>
+            <ellipse cx="10" cy="10" rx="7" ry="3.8" transform="rotate(35 10 10)" fill="url(#nav-ribbon-g2)" fill-opacity="0.16" stroke="url(#nav-ribbon-g2)" stroke-width="1.6"/>
+            <ellipse cx="10" cy="10" rx="3.8" ry="7" fill="none" stroke="url(#nav-ribbon-g3)" stroke-width="1.45"/>
+          </svg>
+        </span>
+        <span data-i18n="brandName">Antigravity Themes</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#simulator" data-i18n="navSimulator">Live Simulator</a>
+        <a href="#themes" data-i18n="navThemes">8 Curated Themes</a>
+        <a href="#why" data-i18n="navWhy">Why Client-Native</a>
+        <a href="#install" data-i18n="navInstall">Quick Start</a>
+        <a href="#custom" data-i18n="navCustom">Custom Themes</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="lang-toggle" class="nav-btn" aria-label="Switch language">
+          <span id="lang-toggle-label">中文</span>
+        </button>
+        <a class="nav-btn nav-btn-accent" href="https://github.com/akelabs/antigravity-themes" target="_blank" rel="noopener noreferrer">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <canvas id="hero-particles" class="hero-particles" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <div class="eyebrow-pill">
+          <span class="eyebrow-dots" aria-hidden="true">
+            <span style="background:#38BDF8"></span>
+            <span style="background:#F472B6"></span>
+            <span style="background:#2DD4BF"></span>
+          </span>
+          <span data-i18n="heroEyebrow">Standalone Client-Native Theme Plugin for Google Antigravity 2.0</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-i18n="heroTitle">Antigravity Themes</span>
+          <span class="pulse-cursor" aria-hidden="true"></span>
+        </h1>
+
+        <p class="hero-subtitle" id="hero-subtitle">
+          <strong>Animated ASCII wallpapers</strong> and <strong>full-window themes</strong> for Google Antigravity 2.0 — native, frameless, and one click away.
+        </p>
+
+        <p class="hero-zero-line" id="hero-zero-line">
+          <strong>MIT full-source open · 0 background daemons · 0 local CDP/debug ports · 0 main-process patches · 0 network requests</strong>
+        </p>
+
+        <div class="badge-row" aria-label="Project highlights">
+          <span class="flat-badge">
+            <span class="flat-badge-k">license</span>
+            <span class="flat-badge-v green" data-i18n="badgeLicense">MIT (Full Source)</span>
+          </span>
+          <span class="flat-badge">
+            <span class="flat-badge-k">themes</span>
+            <span class="flat-badge-v blue" data-i18n="badgeThemes">8 curated + custom</span>
+          </span>
+          <span class="flat-badge">
+            <span class="flat-badge-k">platform</span>
+            <span class="flat-badge-v ochre">Windows | macOS | Linux | Web</span>
+          </span>
+          <span class="flat-badge">
+            <span class="flat-badge-k">Node.js</span>
+            <span class="flat-badge-v rose">18+ · 0 deps</span>
+          </span>
+        </div>
+
+        <div class="hero-cta-row">
+          <a class="btn-primary" href="#simulator" id="cta-open-sim" data-i18n="ctaTrySim">Try Live Simulator</a>
+          <a class="btn-secondary" href="#install" data-i18n="ctaInstall">AI One-Click / Quick Install</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Highlight: Interactive Antigravity 2.0 Desktop Simulator -->
+    <section class="sim-section" id="simulator" aria-label="Antigravity 2.0 Interactive Simulator">
+      <div class="container">
+        <div class="sim-frame-wrap">
+          <div class="sim-window is-themed" id="sim-window">
+            <!-- Real Canvas 2D ASCII Scene Canvas -->
+            <canvas id="sim-canvas" class="sim-canvas" aria-hidden="true"></canvas>
+
+            <!-- Window Titlebar -->
+            <div class="sim-titlebar">
+              <div class="sim-title-left">
+                <div class="sim-traffic" aria-hidden="true">
+                  <span class="dot-r"></span>
+                  <span class="dot-y"></span>
+                  <span class="dot-g"></span>
+                </div>
+                <span class="sim-workspace-pill">
+                  <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M2 4.5h4.2l1.4 1.6H14v6.4a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V4.5z"/>
+                  </svg>
+                  <span>antigravity-themes</span>
+                </span>
+              </div>
+
+              <div class="sim-title-center">
+                <span>Antigravity 2.0</span>
+                <span class="sim-agent-pill" id="sim-agent-pill">
+                  <span class="sim-agent-dot" aria-hidden="true"></span>
+                  <span data-i18n="simAgentRunning">Agent running · 1.8× speed</span>
+                </span>
+              </div>
+
+              <div class="sim-title-right">
+                <span class="sim-mode-tag" id="sim-mode-tag">Full Window · ASCII</span>
+              </div>
+            </div>
+
+            <!-- Main App Shell Body -->
+            <div class="sim-body">
+              <!-- Sidebar -->
+              <aside class="sim-sidebar" aria-label="Simulated Conversations">
+                <div class="sim-sidebar-head">
+                  <span data-i18n="simSidebarTitle">Conversations</span>
+                  <span>3</span>
+                </div>
+                <div class="sim-sidebar-row is-active">
+                  <span class="sim-sidebar-dot"></span>
+                  <span class="sim-sidebar-row-title" data-i18n="simChat1">Theme capsule live preview</span>
+                </div>
+                <div class="sim-sidebar-row">
+                  <span class="sim-sidebar-dot"></span>
+                  <span class="sim-sidebar-row-title" data-i18n="simChat2">Refactor scene-core canvas</span>
+                </div>
+                <div class="sim-sidebar-row">
+                  <span class="sim-sidebar-dot"></span>
+                  <span class="sim-sidebar-row-title" data-i18n="simChat3">Verify Pulse coexistence</span>
+                </div>
+
+                <div class="sim-sidebar-footer">
+                  <strong data-i18n="simTipHeading">Interactive Tips</strong>
+                  <span data-i18n="simTipBody">Click the theme pill below, press Ctrl+Alt+W, or type /theme snow in the composer.</span>
+                </div>
+              </aside>
+
+              <!-- Main Sheet -->
+              <div class="sim-sheet" id="sim-sheet">
+                <div class="sim-conversation" id="sim-conversation">
+                  <div class="sim-user-bubble" data-i18n="simUserMsg">
+                    Show me how the theme capsule sits beside Pulse and switches themes without breaking the Morandi context bar.
+                  </div>
+
+                  <div class="sim-assistant-msg">
+                    <div class="sim-assistant-meta">
+                      <span class="sim-assistant-badge">
+                        <svg width="11" height="11" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                          <path d="M8 1l1.8 4.6L14.5 7l-4.7 1.4L8 13l-1.8-4.6L1.5 7l4.7-1.4L8 1z"/>
+                        </svg>
+                        <span>Gemini 4 Argon</span>
+                      </span>
+                      <span data-i18n="simAssistantSub">Calm text column · Full-window tokens synced</span>
+                    </div>
+                    <div data-i18n="simAssistantText">
+                      Both capsules mount cleanly inside <code>.agy-composer-footer</code>. Click the theme capsule below (or type <code>/theme</code>) to open the hover-to-animate strip right above the composer — hover any card to animate, click to live-preview the whole window, then Apply or press Esc to revert.
+                    </div>
+                    <pre class="sim-assistant-code"><code><span class="sim-code-c" data-i18n="simCodeComment">// Drop .json/.js into ~/.gemini/tools/agy-themes/ &amp; run --ensure (~20ms)</span>
+<span class="sim-code-k">window</span>.__AGY_THEMES_API__.registerTheme({
+  id: <span class="sim-code-s">'midnight-tea'</span>, name: <span class="sim-code-s">'Midnight Tea'</span>, light: <span class="sim-code-k">false</span>,
+  sky: <span class="sim-code-s">'#0e1b18'</span>, floor: <span class="sim-code-s">'#183029'</span>, accent: <span class="sim-code-s">'#8de4c4'</span>
+});</code></pre>
+                  </div>
+
+                  <div class="sim-slash-toast" id="sim-slash-toast" role="status" aria-live="polite"></div>
+                </div>
+
+                <!-- Composer + Floating Horizontal Thumbnail Strip -->
+                <div class="sim-composer-zone" id="sim-composer-zone">
+                  <!-- Floating Horizontal Dynamic Thumbnail Strip -->
+                  <div class="theme-strip-popover" id="theme-strip" role="dialog" aria-label="Theme Picker Strip">
+                    <div class="strip-topbar">
+                      <div class="strip-status-group">
+                        <span class="strip-dot" id="strip-dot" aria-hidden="true"></span>
+                        <span class="strip-heading" id="strip-heading">Honu Lagoon</span>
+                        <span class="strip-preview-pill" id="strip-preview-pill" data-i18n="stripLiveBadge">Live Preview</span>
+                      </div>
+                      <div class="strip-actions">
+                        <button type="button" class="strip-btn" id="btn-toggle-tweaks" aria-expanded="false">
+                          <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                            <path d="M2 4h12M2 8h12M2 12h12"/>
+                            <circle cx="5.5" cy="4" r="1.4" fill="currentColor"/>
+                            <circle cx="10.5" cy="8" r="1.4" fill="currentColor"/>
+                            <circle cx="6.5" cy="12" r="1.4" fill="currentColor"/>
+                          </svg>
+                          <span data-i18n="btnCustomize">Customize</span>
+                        </button>
+                        <button type="button" class="strip-btn" id="btn-strip-cancel" data-i18n="btnCancel">Cancel (Esc)</button>
+                        <button type="button" class="strip-btn strip-btn-apply" id="btn-strip-apply" data-i18n="btnApply">Apply</button>
+                      </div>
+                    </div>
+
+                    <!-- Collapsible Fine-Tune Controls -->
+                    <div class="strip-tweaks" id="strip-tweaks" hidden>
+                      <div class="tweak-field">
+                        <span class="tweak-label" data-i18n="tweakGlyphs">Glyph Set</span>
+                        <div class="tweak-seg" id="seg-glyphs" role="group" aria-label="Glyph set">
+                          <button type="button" data-glyph="ascii" class="is-active">ASCII</button>
+                          <button type="button" data-glyph="braille">Braille</button>
+                          <button type="button" data-glyph="blocks">Blocks</button>
+                          <button type="button" data-glyph="katakana">Kata</button>
+                        </div>
+                      </div>
+
+                      <div class="tweak-field">
+                        <span class="tweak-label">
+                          <span data-i18n="tweakBrightness">Brightness</span>
+                          <span id="intensity-val">100%</span>
+                        </span>
+                        <input type="range" id="range-intensity" class="tweak-range" min="20" max="100" value="100" aria-label="Brightness">
+                      </div>
+
+                      <div class="tweak-field">
+                        <span class="tweak-label" data-i18n="tweakDensity">Density</span>
+                        <div class="tweak-seg" id="seg-scale" role="group" aria-label="Density">
+                          <button type="button" data-scale="fine" data-i18n="scaleFine">Fine</button>
+                          <button type="button" data-scale="normal" class="is-active" data-i18n="scaleNormal">Normal</button>
+                          <button type="button" data-scale="chunky" data-i18n="scaleChunky">Chunky</button>
+                        </div>
+                      </div>
+
+                      <div class="tweak-switches">
+                        <button type="button" class="tweak-chip is-active" id="chip-recolor" data-i18n="chipFullWindow">Full-Window Recolor</button>
+                        <button type="button" class="tweak-chip is-active" id="chip-reactive" data-i18n="chipAiBoost">AI Running Boost</button>
+                        <button type="button" class="tweak-chip" id="chip-ripple" data-i18n="chipRipple">Trigger Completion Ripple</button>
+                        <button type="button" class="tweak-chip" id="chip-pause" data-i18n="chipPause">Pause Motion</button>
+                      </div>
+                    </div>
+
+                    <!-- Horizontal Thumbnail Scroll-Snap Track -->
+                    <div class="strip-track-wrap">
+                      <button type="button" class="strip-nav-btn prev" id="strip-prev" aria-label="Scroll themes left">
+                        <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                          <path d="M10 3.5L5.5 8 10 12.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </button>
+                      <div class="strip-track" id="strip-track" role="listbox" aria-label="Theme thumbnails"></div>
+                      <button type="button" class="strip-nav-btn next" id="strip-next" aria-label="Scroll themes right">
+                        <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                          <path d="M6 3.5L10.5 8 6 12.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Official Antigravity 2.0 Composer Box (.surface-composer) -->
+                  <div class="sim-composer" id="sim-composer">
+                    <input
+                      type="text"
+                      id="sim-input"
+                      class="sim-composer-input"
+                      autocomplete="off"
+                      spellcheck="false"
+                      placeholder="Ask anything, @ to mention, /theme to switch themes"
+                      aria-label="Composer input — try typing /theme"
+                    >
+                    <div class="sim-composer-footer">
+                      <div class="sim-footer-left">
+                        <span class="sim-plus-btn" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M8 3v10M3 8h10" stroke-linecap="round"/>
+                          </svg>
+                        </span>
+                        <span class="sim-model-label">Gemini 4 Argon</span>
+                      </div>
+
+                      <div class="sim-footer-right">
+                        <!-- Native Frameless Theme Trigger Button (standalone, fixed Theme / 主题 label + custom tooltip) -->
+                        <div class="sim-theme-wrap">
+                          <button
+                            type="button"
+                            id="sim-theme-capsule"
+                            class="sim-theme-capsule"
+                            data-agy-theme-capsule="1"
+                            aria-expanded="false"
+                            aria-controls="theme-strip"
+                          >
+                            <svg class="sim-theme-icon" width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                              <defs>
+                                <linearGradient id="sim-ribbon-g1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                  <stop offset="0%" stop-color="#38BDF8"/>
+                                  <stop offset="100%" stop-color="#A855F7"/>
+                                </linearGradient>
+                                <linearGradient id="sim-ribbon-g2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                  <stop offset="0%" stop-color="#F472B6"/>
+                                  <stop offset="100%" stop-color="#FBBF24"/>
+                                </linearGradient>
+                                <linearGradient id="sim-ribbon-g3" x1="0%" y1="0%" x2="0%" y2="100%">
+                                  <stop offset="0%" stop-color="#2DD4BF"/>
+                                  <stop offset="100%" stop-color="#60A5FA"/>
+                                </linearGradient>
+                              </defs>
+                              <ellipse cx="10" cy="10" rx="7" ry="3.8" transform="rotate(-35 10 10)" fill="url(#sim-ribbon-g1)" fill-opacity="0.16" stroke="url(#sim-ribbon-g1)" stroke-width="1.6"/>
+                              <ellipse cx="10" cy="10" rx="7" ry="3.8" transform="rotate(35 10 10)" fill="url(#sim-ribbon-g2)" fill-opacity="0.16" stroke="url(#sim-ribbon-g2)" stroke-width="1.6"/>
+                              <ellipse cx="10" cy="10" rx="3.8" ry="7" fill="none" stroke="url(#sim-ribbon-g3)" stroke-width="1.45"/>
+                            </svg>
+                            <span id="sim-theme-capsule-label">Theme</span>
+                          </button>
+                          <div class="sim-theme-tooltip" id="sim-theme-tooltip" role="tooltip">Theme: Honu Lagoon</div>
+                        </div>
+
+                        <!-- Independent Optional Companion: Antigravity Pulse Context Capsule -->
+                        <div class="sim-pulse-wrap">
+                          <button
+                            type="button"
+                            id="sim-pulse-capsule"
+                            class="sim-pulse-capsule"
+                            data-agy-context-capsule="1"
+                            title="Antigravity Pulse (optional independent plugin)"
+                          >
+                            <span class="sim-pulse-speed">
+                              <svg width="10" height="12" viewBox="0 0 12 14" fill="currentColor" aria-hidden="true">
+                                <path d="M7.2 1L1.5 8h4.2L4.8 13l5.7-7H6.3L7.2 1z"/>
+                              </svg>
+                              <span id="sim-tok-speed">68 tok/s</span>
+                            </span>
+                            <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true">
+                              <rect x="1" y="1.8" width="16" height="8.4" rx="4.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-opacity="0.55"/>
+                              <rect x="2.8" y="3.4" width="10.9" height="5.2" rx="2.6" fill="#5E9E8E"/>
+                            </svg>
+                            <span>31k/256k, 12.1%</span>
+                          </button>
+
+                          <!-- Authentic Pulse Hover Tooltip -->
+                          <div class="sim-pulse-tooltip" role="tooltip">
+                            <div class="pulse-tip-head">
+                              <span>Gemini 4 Argon</span>
+                              <span data-i18n="pulseUsed">12.1% used</span>
+                            </div>
+                            <div class="pulse-tip-bar"><span></span></div>
+                            <div class="pulse-tip-row">
+                              <span data-i18n="pulseCtxUsed">Context Used</span>
+                              <b>31,000 / 256,000</b>
+                            </div>
+                            <div class="pulse-tip-row">
+                              <span data-i18n="pulseRemaining">Remaining Capacity</span>
+                              <b>225,000 (87.9%)</b>
+                            </div>
+                            <div class="pulse-tip-div"></div>
+                            <div class="pulse-tip-row">
+                              <span data-i18n="pulseSpeed">Generation Speed</span>
+                              <b id="pulse-tip-speed">68 tok/s (avg 63 tok/s)</b>
+                            </div>
+                            <div class="pulse-tip-row">
+                              <span data-i18n="pulseCache">Prompt Cache Hit</span>
+                              <b>92.4%</b>
+                            </div>
+                            <div class="pulse-tip-div"></div>
+                            <div class="pulse-tip-row">
+                              <span data-i18n="pulseQuota">5h Remaining Quota</span>
+                              <b>84% · 2h 40m</b>
+                            </div>
+                          </div>
+                        </div>
+
+                        <span class="sim-turbo-btn" aria-hidden="true">
+                          <span data-i18n="turboLabel">Turbo</span>
+                          <svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6">
+                            <path d="M3 4.5L6 7.5L9 4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                          </svg>
+                        </span>
+
+                        <button type="button" id="sim-send-btn" class="sim-send-btn" aria-label="Run command in simulator">
+                          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+                            <path d="M8 12.5V3.5M4 7.5L8 3.5L12 7.5" stroke-linecap="round" stroke-linejoin="round"/>
+                          </svg>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Scenario Pills beneath Simulator -->
+        <div class="sim-scenario-bar" role="toolbar" aria-label="Simulator quick actions">
+          <button type="button" class="scenario-pill" id="sc-open-strip" data-i18n="scOpenStrip">Open Theme Strip (/theme)</button>
+          <button type="button" class="scenario-pill" id="sc-ai-running" data-i18n="scAiRunning">Simulate AI Running Boost</button>
+          <button type="button" class="scenario-pill" id="sc-ripple" data-i18n="scRipple">Fire Completion Ripple</button>
+          <button type="button" class="scenario-pill" id="sc-light-snow" data-i18n="scLightSnow">Preview Daylight Theme (Snowfall)</button>
+          <button type="button" class="scenario-pill" id="sc-recolor" data-i18n="scRecolor">Switch: Wallpaper Only / Full Window</button>
+          <button type="button" class="scenario-pill" id="sc-pause" data-i18n="scPause">Pause Animation</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 Curated Themes Gallery -->
+    <section class="section" id="themes">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow" data-i18n="themesEyebrow">8 Curated Worlds</div>
+          <h2 class="section-title" data-i18n="themesTitle">Crafted for focus — 7 dark scenes &amp; 1 daylight scene</h2>
+          <p class="section-desc" data-i18n="themesDesc">
+            Rendered live with pure procedural Canvas 2D ASCII engines. Static by default to save power; hover any card to watch it come alive, or click to load it directly into the simulator above.
+          </p>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Why Client-Native & Coexistence -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow" data-i18n="whyEyebrow">MIT Open Source · Client-Native Architecture</div>
+          <h2 class="section-title" data-i18n="whyTitle">Full-source transparent. Zero daemons. Zero debug ports.</h2>
+          <p class="section-desc" data-i18n="whyDesc">
+            Every line of source code is openly auditable under MIT — zero background daemons, zero local CDP remote-debugging ports, zero main-process patching, and zero network requests. Works 100% standalone inside .agy-composer-footer and coexists peacefully with independent plugins like Antigravity Pulse and antigravity2-cn.
+          </p>
+        </div>
+
+        <div class="compare-card">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th data-i18n="cmpColDim">Dimension</th>
+                <th data-i18n="cmpColOther">Main-Process Mods / Background CDP Daemons</th>
+                <th data-i18n="cmpColOurs">Antigravity Themes (MIT · Client-Native)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-i18n="cmpR1K">Security &amp; Footprint</td>
+                <td data-i18n="cmpR1A">Patches main.js or opens local CDP debug ports with resident background daemons</td>
+                <td data-i18n="cmpR1B">MIT full source · 0 daemons · 0 debug ports · ~20ms preload static embed + .orig.bak</td>
+              </tr>
+              <tr>
+                <td data-i18n="cmpR2K">Trigger &amp; UX</td>
+                <td data-i18n="cmpR2A">Hidden behind English-only topbar selectors or cluttered sidebars</td>
+                <td data-i18n="cmpR2B">Native frameless h-7 Theme button + hover-to-animate strip above composer + /theme</td>
+              </tr>
+              <tr>
+                <td data-i18n="cmpR3K">Rendering &amp; Power</td>
+                <td data-i18n="cmpR3A">Heavy video loops, WebGL leaks, or 50 bundled unused scenes</td>
+                <td data-i18n="cmpR3B">8 curated pure Canvas 2D scenes · static thumbnails · calm text column</td>
+              </tr>
+              <tr>
+                <td data-i18n="cmpR4K">Coexistence</td>
+                <td data-i18n="cmpR4A">Overwrites preload hooks or breaks Morandi capsule colors</td>
+                <td data-i18n="cmpR4B">Independent markers · 100% compatible with Pulse &amp; antigravity2-cn</td>
+              </tr>
+              <tr>
+                <td data-i18n="cmpR5K">Extensibility</td>
+                <td data-i18n="cmpR5A">Manual repatching or silent failures inside Electron's preload sandbox</td>
+                <td data-i18n="cmpR5B">Drop .json / .js into ~/.gemini/tools/agy-themes/ → ~20ms --ensure static embed</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="3" width="12" height="10" rx="2"/>
+                <path d="M5 10h6"/>
+              </svg>
+            </span>
+            <h3 data-i18n="pil1T">Hover-to-Animate Strip</h3>
+            <p data-i18n="pil1P">Inspired by Claude Code /theme: opens right above the composer in isolated Shadow DOM, stays static until hovered, previews full-window on click, and reverts instantly on Esc.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon ochre" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M8 2v3M8 11v3M2 8h3M11 8h3M4 4l2 2M10 10l2 2M12 4l-2 2M6 10l-2 2"/>
+              </svg>
+            </span>
+            <h3 data-i18n="pil2T">Agent-Reactive Motion</h3>
+            <p data-i18n="pil2P">Listens quietly to active agent activity: smoothly accelerates scene flow while AI works and sweeps a luminous completion ripple across the window when a run finishes.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon blue" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M8 1.5l5.5 2.5v4c0 3.3-2.3 5.5-5.5 6.5C4.8 13.5 2.5 11.3 2.5 8V4L8 1.5z"/>
+              </svg>
+            </span>
+            <h3 data-i18n="pil3T">MIT Open Source · Zero Daemons</h3>
+            <p data-i18n="pil3P">100% auditable source with zero local CDP debug ports, zero innerHTML, and zero network calls. Ships with a zero-dependency Node installer plus zero-patch Chrome/Edge MV3 &amp; Tampermonkey exports.</p>
+          </article>
+        </div>
+
+        <div class="trio-pills" aria-label="Independent Coexisting Ecosystem">
+          <span class="trio-pill"><span class="dot" style="background:#38BDF8"></span>Antigravity Themes</span>
+          <a class="trio-pill" href="https://github.com/akelabs/antigravity-pulse" target="_blank" rel="noopener noreferrer"><span class="dot" style="background:#5E9E8E"></span>Antigravity Pulse</a>
+          <a class="trio-pill" href="https://github.com/qqxpee/antigravity2-cn" target="_blank" rel="noopener noreferrer"><span class="dot" style="background:#C6A265"></span>antigravity2-cn</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Start Installation -->
+    <section class="section" id="install">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow" data-i18n="installEyebrow">Quick Start</div>
+          <h2 class="section-title" data-i18n="installTitle">AI one-click prompt, ~20ms desktop patch, or zero-patch web extension.</h2>
+          <p class="section-desc" data-i18n="installDesc">
+            Copy one sentence to let your AI assistant follow SKILL.md, export a zero-patch browser extension without touching app.asar, or run the Node.js 18+ installer with automatic backup and SHA-256 --ensure self-healing.
+          </p>
+        </div>
+
+        <div class="install-box">
+          <div class="install-tabs" role="tablist" aria-label="Installation methods">
+            <button type="button" id="tab-ai" class="install-tab is-active" role="tab" aria-selected="true" data-tab="ai" data-i18n="tabAi">AI One-Click (SKILL.md)</button>
+            <button type="button" id="tab-web" class="install-tab" role="tab" aria-selected="false" data-tab="web" data-i18n="tabWeb">Zero-Patch Web Extension</button>
+            <button type="button" id="tab-win" class="install-tab" role="tab" aria-selected="false" data-tab="win">Windows (PowerShell)</button>
+            <button type="button" id="tab-mac" class="install-tab" role="tab" aria-selected="false" data-tab="mac">macOS (Apple Silicon / Intel)</button>
+            <button type="button" id="tab-linux" class="install-tab" role="tab" aria-selected="false" data-tab="linux">Linux</button>
+            <button type="button" id="tab-manage" class="install-tab" role="tab" aria-selected="false" data-tab="manage" data-i18n="tabManage">Check, --ensure &amp; Uninstall</button>
+          </div>
+
+          <div class="install-panel" role="tabpanel" aria-labelledby="tab-ai" data-panel="ai">
+            <p class="install-note">
+              <span data-i18n="instAiNote">Paste this prompt into Antigravity, Claude Code, Codex, or any terminal-capable AI assistant — it reads the official deployment contract, detects your OS/chip, and asks before restarting Antigravity:</span>
+              <a class="inline-link" href="https://github.com/akelabs/antigravity-themes/blob/main/SKILL.md" target="_blank" rel="noopener noreferrer">SKILL.md ↗</a>
+            </p>
+            <div class="code-block-wrap">
+              <div class="code-block-head">
+                <span data-i18n="aiPromptHead">AI One-Click Prompt (Antigravity / Claude Code / Codex)</span>
+                <button type="button" class="copy-btn" data-copy-target="cmd-ai">Copy</button>
+              </div>
+              <pre class="code-block code-block-wraptext" id="cmd-ai" data-i18n="cmdAiPrompt">Read https://github.com/akelabs/antigravity-themes/blob/main/SKILL.md and follow it to install Antigravity Themes for my OS (ask for my confirmation before restarting Antigravity).</pre>
+            </div>
+          </div>
+
+          <div class="install-panel" role="tabpanel" aria-labelledby="tab-web" data-panel="web" hidden>
+            <p class="install-note" data-i18n="instWebNote">Never touches desktop app.asar — exports a ready-to-load Chrome / Edge MV3 extension and Tampermonkey userscript to ~/.gemini/tools/antigravity-themes-web/:</p>
+            <div class="code-block-wrap">
+              <div class="code-block-head">
+                <span data-i18n="webCodeHead">Zero-Patch Web Client (--web-only)</span>
+                <button type="button" class="copy-btn" data-copy-target="cmd-web">Copy</button>
+              </div>
+              <pre class="code-block" id="cmd-web"># Windows (PowerShell):
+$s = "$env:TEMP\agy-themes-install.ps1"; Invoke-WebRequest "https://github.com/akelabs/antigravity-themes/releases/latest/download/install.ps1" -OutFile $s -UseBasicParsing; powershell -NoProfile -ExecutionPolicy Bypass -File "$s" -Action web; Remove-Item $s -ErrorAction SilentlyContinue
+
+# macOS / Linux (Bash):
+s="$(mktemp -t agy-themes.XXXXXX)" &amp;&amp; curl -fsSL https://github.com/akelabs/antigravity-themes/releases/latest/download/install.sh -o "$s" &amp;&amp; bash "$s" --web; rm -f "$s"
+
+# Or inside a cloned repo:
+node install-theme-capsule.js --web-only
+# Load ~/.gemini/tools/antigravity-themes-web/ via chrome://extensions/ (Developer mode -&gt; Load unpacked)</pre>
+            </div>
+          </div>
+
+          <div class="install-panel" role="tabpanel" aria-labelledby="tab-win" data-panel="win" hidden>
+            <p class="install-note" data-i18n="instWinNote">Run the one-line Release installer in PowerShell (or clone the repo and run .\scripts\install.ps1; supports -Action install / check / ensure / uninstall / web and -Confirm / -NoRestart):</p>
+            <div class="code-block-wrap">
+              <div class="code-block-head">
+                <span>Windows PowerShell (Release One-Liner)</span>
+                <button type="button" class="copy-btn" data-copy-target="cmd-win">Copy</button>
+              </div>
+              <pre class="code-block" id="cmd-win">$s = "$env:TEMP\agy-themes-install.ps1"; Invoke-WebRequest "https://github.com/akelabs/antigravity-themes/releases/latest/download/install.ps1" -OutFile $s -UseBasicParsing; powershell -NoProfile -ExecutionPolicy Bypass -File "$s"; Remove-Item $s -ErrorAction SilentlyContinue</pre>
+            </div>
+          </div>
+
+          <div class="install-panel" role="tabpanel" aria-labelledby="tab-mac" data-panel="mac" hidden>
+            <p class="install-note" data-i18n="instMacNote">Atomically patches Antigravity.app in ~20ms, updates ElectronAsarIntegrity in Info.plist, applies local ad-hoc codesign, and restarts cleanly (supports --check / --ensure / --uninstall / --web / --no-restart):</p>
+            <div class="code-block-wrap">
+              <div class="code-block-head">
+                <span>macOS Terminal (ARM64 &amp; Intel)</span>
+                <button type="button" class="copy-btn" data-copy-target="cmd-mac">Copy</button>
+              </div>
+              <pre class="code-block" id="cmd-mac"># Apple Silicon (M1 / M2 / M3 / M4)
+s="$(mktemp -t agy-themes.XXXXXX)" &amp;&amp; curl -fsSL https://github.com/akelabs/antigravity-themes/releases/latest/download/install.sh -o "$s" &amp;&amp; bash "$s" --arch arm64; rm -f "$s"
+
+# Intel Mac (x86_64)
+s="$(mktemp -t agy-themes.XXXXXX)" &amp;&amp; curl -fsSL https://github.com/akelabs/antigravity-themes/releases/latest/download/install.sh -o "$s" &amp;&amp; bash "$s" --arch intel; rm -f "$s"</pre>
+            </div>
+          </div>
+
+          <div class="install-panel" role="tabpanel" aria-labelledby="tab-linux" data-panel="linux" hidden>
+            <p class="install-note" data-i18n="instLinuxNote">Detects standard Linux Antigravity installations automatically (falls back to --web-only if not found), or pass --asar &lt;path&gt; for custom installs:</p>
+            <div class="code-block-wrap">
+              <div class="code-block-head">
+                <span>Linux Shell</span>
+                <button type="button" class="copy-btn" data-copy-target="cmd-linux">Copy</button>
+              </div>
+              <pre class="code-block" id="cmd-linux">s="$(mktemp -t agy-themes.XXXXXX)" &amp;&amp; curl -fsSL https://github.com/akelabs/antigravity-themes/releases/latest/download/install.sh -o "$s" &amp;&amp; bash "$s"; rm -f "$s"</pre>
+            </div>
+          </div>
+
+          <div class="install-panel" role="tabpanel" aria-labelledby="tab-manage" data-panel="manage" hidden>
+            <p class="install-note" data-i18n="instManageNote">Verify status &amp; SHA-256 fingerprint in &lt; 5ms, run --ensure (~20ms) after Antigravity updates or custom theme edits, or cleanly uninstall without touching Pulse or antigravity2-cn:</p>
+            <div class="code-block-wrap">
+              <div class="code-block-head">
+                <span>Cross-Platform CLI</span>
+                <button type="button" class="copy-btn" data-copy-target="cmd-manage">Copy</button>
+              </div>
+              <pre class="code-block" id="cmd-manage">node ~/.gemini/tools/install-theme-capsule.js --check             # &lt;5ms status &amp; fingerprint check
+node ~/.gemini/tools/install-theme-capsule.js --ensure            # ~20ms self-heal &amp; custom theme static embed
+node ~/.gemini/tools/install-theme-capsule.js --uninstall --clean # lossless removal</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Drop-In Custom Themes -->
+    <section class="section" id="custom">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow" data-i18n="customEyebrow">Extensible By Design</div>
+          <h2 class="section-title" data-i18n="customTitle">Add your own theme in 30 seconds</h2>
+          <p class="section-desc" data-i18n="customDesc">
+            No fork or source edits needed. Drop a .json palette or custom .js procedural scene into your local themes directory and run --ensure (~20ms static embed for Electron's preload sandbox).
+          </p>
+        </div>
+
+        <div class="custom-grid">
+          <div class="custom-steps">
+            <div class="custom-step">
+              <h3 data-i18n="cs1T">1. Create a file in ~/.gemini/tools/agy-themes/</h3>
+              <p data-i18n="cs1P">Save a declarative .json palette (auto-paired with the built-in ambient engine) or a full .js procedural scene exporting createScene(helpers).</p>
+            </div>
+            <div class="custom-step">
+              <h3 data-i18n="cs2T">2. Run --ensure (~20ms Sandbox-Safe Refresh)</h3>
+              <p data-i18n="cs2P">Run node ~/.gemini/tools/install-theme-capsule.js --ensure (or install.ps1 -Action ensure / install.sh --ensure). It hashes and statically embeds your themes into Electron's sandboxed preload in ~20ms (non-sandboxed environments also auto hot-load).</p>
+            </div>
+            <div class="custom-step">
+              <h3 data-i18n="cs3T">3. Pick it right from the Theme Strip</h3>
+              <p data-i18n="cs3P">Your custom theme immediately appears alongside the 8 curated worlds in the horizontal thumbnail strip and via /theme &lt;id&gt;.</p>
+            </div>
+          </div>
+
+          <div class="code-block-wrap">
+            <div class="code-block-head">
+              <span>~/.gemini/tools/agy-themes/midnight-tea.json</span>
+              <button type="button" class="copy-btn" data-copy-target="cmd-custom">Copy</button>
+            </div>
+            <pre class="code-block" id="cmd-custom">{
+  "id": "midnight-tea",
+  "name": "Midnight Tea",
+  "nameZh": "午夜茶韵",
+  "light": false,
+  "sky": "#0e1d19",
+  "floor": "#19332b",
+  "beam": "#4ea88a",
+  "chrome": "#0d1a16",
+  "panel": "#10211c",
+  "card": "#1b332c",
+  "fg": "#eef7f3",
+  "muted": "#b2cfc5",
+  "border": "#3a6357",
+  "accent": "#8de4c4",
+  "ink": "#d6f2e6",
+  "glyph": "#2a4a3f"
+}</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#fff;font-weight:500;">Antigravity Themes</strong> · MIT License ·
+        <span data-i18n="footerCredit">Procedural ASCII scene algorithms derived from</span>
+        <a href="https://github.com/Mix4o445/antigravity-ascii-wallpapers" target="_blank" rel="noopener noreferrer" style="color:#c9cdd8;text-decoration:underline;">Mix4o445/antigravity-ascii-wallpapers</a> (MIT).
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/akelabs/antigravity-themes/blob/main/SKILL.md" target="_blank" rel="noopener noreferrer">SKILL.md</a>
+        <a href="https://github.com/akelabs/antigravity-pulse" target="_blank" rel="noopener noreferrer">Antigravity Pulse</a>
+        <a href="https://github.com/akelabs/antigravity-themes" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/akelabs/antigravity-themes/blob/main/README.md" target="_blank" rel="noopener noreferrer">README</a>
+        <a href="https://github.com/akelabs/antigravity-themes/blob/main/README_CN.md" target="_blank" rel="noopener noreferrer">简体中文文档</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./theme-engine.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "name": "antigravity-themes",
+  "version": "1.0.0",
+  "description": "Animated ASCII wallpapers & full-window themes for Google Antigravity 2.0 — MIT open-source, zero daemon, zero debug port, 20ms in-memory ASAR patch, and pluggable custom themes.",
+  "license": "MIT",
+  "main": "install-theme-capsule.js",
+  "bin": {
+    "antigravity-themes": "./install-theme-capsule.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build-payload.js",
+    "test": "node tests/run-all.js",
+    "test:unit": "node tests/installer.unit.test.js",
+    "test:asar": "node tests/asar-integration.test.js",
+    "test:engine": "node tests/engine-and-coexistence.test.js",
+    "check": "node install-theme-capsule.js --check",
+    "install:capsule": "node install-theme-capsule.js",
+    "install:ensure": "node install-theme-capsule.js --ensure",
+    "uninstall:capsule": "node install-theme-capsule.js --uninstall",
+    "web": "node install-theme-capsule.js --web-only"
+  },
+  "keywords": [
+    "antigravity",
+    "google-antigravity",
+    "themes",
+    "ascii",
+    "wallpaper",
+    "electron",
+    "asar",
+    "canvas",
+    "userscript",
+    "chrome-extension"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/akelabs/antigravity-themes.git"
+  },
+  "homepage": "https://github.com/akelabs/antigravity-themes#readme",
+  "bugs": {
+    "url": "https://github.com/akelabs/antigravity-themes/issues"
+  },
+  "files": [
+    "install-theme-capsule.js",
+    "dist/theme-capsule-payload.js",
+    "src/",
+    "themes/",
+    "scripts/",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "README.md",
+    "README_CN.md"
+  ]
+}

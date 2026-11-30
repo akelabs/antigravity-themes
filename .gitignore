@@ -1,0 +1,28 @@
+# Dependencies & caches
+node_modules/
+.npm/
+.cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.orig.bak
+.app.asar.*.tmp
+
+# Local user configs & exports
+.gemini/
+antigravity-themes-web/
+coverage/
+tmp/
+temp/
