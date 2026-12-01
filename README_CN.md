@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/01-hero.png" alt="Antigravity Themes：独立原生无框底部栏入口，一键开启居中动态 ASCII 壁纸与整窗主题" width="100%">
+  <a href="https://akelabs.github.io/antigravity-themes/?lang=zh">
+    <img src="assets/01-hero.png" alt="Antigravity Themes：独立原生无框底部栏入口，一键开启居中动态 ASCII 壁纸与整窗主题" width="100%">
+  </a>
 </p>
 
 <h1 align="center">Antigravity Themes</h1>
@@ -7,16 +9,26 @@
 <p align="center"><b>专为 Google Antigravity 2.0 打造的独立、纯客户端原生动态 ASCII 壁纸与整窗换色插件。</b><br>在底部栏原生嵌入透明无框的「<code>主题 / Theme</code>」按钮（三瓣渐变丝带图标悬停旋转），轻点即可在输入框上方弹出悬停即播的动态预览条。<br><sub><b>MIT 全源码透明可审计 · 0 后台常驻进程 · 0 本机调试端口 · 0 主进程侵入 · 0 外部网络请求</b></sub></p>
 
 <p align="center">
-  <a href="https://akelabs.github.io/antigravity-themes/"><img alt="在线交互试穿" src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%A9%BF-8%20%E5%A5%97%E5%8A%A8%E6%80%81%E4%B8%BB%E9%A2%98%E5%85%8D%E5%AE%89%E8%A3%85%E4%BD%93%E9%AA%8C-3B82F6?style=flat-square&labelColor=0B0B0F"></a>
+  <a href="https://akelabs.github.io/antigravity-themes/?lang=zh">
+    <img alt="点击进入在线交互式动态预览" src="https://img.shields.io/badge/%E2%9C%A8%20%E5%9C%A8%E7%BA%BF%E4%BA%A4%E4%BA%92%E9%A2%84%E8%A7%88-%E5%85%8D%E5%AE%89%E8%A3%85%E8%AF%95%E7%A9%BF%E5%85%A8%E9%83%A8%208%20%E5%A5%97%E5%8A%A8%E6%80%81%E4%B8%BB%E9%A2%98%20%E2%86%92-2563EB?style=for-the-badge&labelColor=0F172A">
+  </a><br>
+  <b><a href="https://akelabs.github.io/antigravity-themes/?lang=zh">akelabs.github.io/antigravity-themes</a></b> · <sub>免安装直达 — 浏览器内实时试穿 8 套动态主题与悬停预览条</sub>
+</p>
+
+<p align="center">
   <a href="LICENSE"><img alt="MIT 完整开源" src="https://img.shields.io/badge/license-MIT%20%E5%85%A8%E6%BA%90%E7%A0%81%E5%BC%80%E6%94%BE-5E9E8E?style=flat-square&labelColor=0B0B0F"></a>
+  <a href="https://github.com/akelabs/antigravity-themes/releases/latest"><img alt="Release v1.0.0" src="https://img.shields.io/badge/release-v1.0.0-3B82F6?style=flat-square&labelColor=0B0B0F"></a>
   <img alt="支持平台" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Web-0B0B0F?style=flat-square&labelColor=0B0B0F&color=C6A265">
   <img alt="Node.js 18+" src="https://img.shields.io/badge/Node.js-18%2B%20(%E9%9B%B6%E4%BE%9D%E8%B5%96)-0B0B0F?style=flat-square&labelColor=0B0B0F&color=C26C77">
 </p>
 
-<p align="center"><a href="#三种零门槛上手方式"><b>三种低门槛上手</b></a> · <a href="https://akelabs.github.io/antigravity-themes/"><b>在线交互试穿页</b></a> · <a href="SKILL.md"><b>AI 部署契约 (<code>SKILL.md</code>)</b></a> · <a href="#原生架构"><b>源码透明与零守护</b></a> · <a href="#8-套首发精选主题"><b>8 套主题</b></a> · <a href="#快速安装"><b>命令行与 Release</b></a> · <a href="#自定义外部主题"><b>自定义主题</b></a><br><sub><a href="README.md">English</a> · <a href="README_CN.md">简体中文</a></sub></p>
+<p align="center"><a href="#三种零门槛上手方式"><b>三种低门槛上手</b></a> · <a href="SKILL.md"><b>AI 部署契约 (<code>SKILL.md</code>)</b></a> · <a href="#原生架构"><b>源码透明与零守护</b></a> · <a href="#8-套首发精选主题"><b>8 套主题</b></a> · <a href="#快速安装"><b>命令行与 Release</b></a> · <a href="#自定义外部主题"><b>自定义主题</b></a><br><sub><a href="README.md">English</a> · <a href="README_CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <img src="assets/demo-preview.gif" alt="Antigravity Themes 动态演示" width="88%">
+  <a href="https://akelabs.github.io/antigravity-themes/?lang=zh">
+    <img src="assets/demo-preview.gif" alt="Antigravity Themes 动态演示" width="88%">
+  </a><br>
+  <sub><a href="https://akelabs.github.io/antigravity-themes/?lang=zh">点击上方动图即可直接在浏览器打开在线交互模拟器 →</a></sub>
 </p>
 
 ---

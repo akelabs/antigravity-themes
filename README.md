@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/01-hero.png" alt="Antigravity Themes: animated ASCII wallpapers and full-window themes triggered from a native frameless Theme button" width="100%">
+  <a href="https://akelabs.github.io/antigravity-themes/">
+    <img src="assets/01-hero.png" alt="Antigravity Themes: animated ASCII wallpapers and full-window themes triggered from a native frameless Theme button" width="100%">
+  </a>
 </p>
 
 <h1 align="center">Antigravity Themes</h1>
@@ -7,16 +9,26 @@
 <p align="center"><b>100% client-native animated ASCII wallpapers &amp; full-window themes for Google Antigravity 2.0.</b><br>A standalone, frameless <code>Theme</code> button in the composer footer with a hover-spinning tri-petal ribbon icon and an inline hover-to-animate preview strip above the composer.<br><sub><b>MIT full-source open &amp; auditable · 0 background daemons · 0 local CDP/debug ports · 0 main-process patches · 0 network requests</b></sub></p>
 
 <p align="center">
-  <a href="https://akelabs.github.io/antigravity-themes/"><img alt="Interactive Live Preview" src="https://img.shields.io/badge/Live%20Preview-Try%208%20Themes%20Online-3B82F6?style=flat-square&labelColor=0B0B0F"></a>
+  <a href="https://akelabs.github.io/antigravity-themes/">
+    <img alt="Try All 8 Animated Themes Live Online" src="https://img.shields.io/badge/%E2%9C%A8%20LIVE%20INTERACTIVE%20PREVIEW-Try%20All%208%20Themes%20in%20Browser%20%E2%86%92-2563EB?style=for-the-badge&labelColor=0F172A">
+  </a><br>
+  <b><a href="https://akelabs.github.io/antigravity-themes/">akelabs.github.io/antigravity-themes</a></b> · <sub>Zero install — hover thumbnails, click to live-preview all 8 animated worlds</sub>
+</p>
+
+<p align="center">
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT%20(Full%20Source)-5E9E8E?style=flat-square&labelColor=0B0B0F"></a>
+  <a href="https://github.com/akelabs/antigravity-themes/releases/latest"><img alt="Release v1.0.0" src="https://img.shields.io/badge/release-v1.0.0-3B82F6?style=flat-square&labelColor=0B0B0F"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Web-0B0B0F?style=flat-square&labelColor=0B0B0F&color=C6A265">
   <img alt="Node.js 18+" src="https://img.shields.io/badge/Node.js-18%2B%20(0%20deps)-0B0B0F?style=flat-square&labelColor=0B0B0F&color=C26C77">
 </p>
 
-<p align="center"><a href="#get-started-in-seconds"><b>3 Ways to Start</b></a> · <a href="https://akelabs.github.io/antigravity-themes/"><b>Interactive Online Preview</b></a> · <a href="SKILL.md"><b>AI Skill (<code>SKILL.md</code>)</b></a> · <a href="#why-client-native"><b>Why Client-Native?</b></a> · <a href="#8-curated-themes"><b>8 Themes</b></a> · <a href="#quick-start"><b>CLI &amp; Releases</b></a> · <a href="#custom-themes"><b>Custom Themes</b></a><br><sub><a href="README.md">English</a> · <a href="README_CN.md">简体中文</a></sub></p>
+<p align="center"><a href="#get-started-in-seconds"><b>3 Ways to Start</b></a> · <a href="SKILL.md"><b>AI Skill (<code>SKILL.md</code>)</b></a> · <a href="#why-client-native"><b>Why Client-Native?</b></a> · <a href="#8-curated-themes"><b>8 Themes</b></a> · <a href="#quick-start"><b>CLI &amp; Releases</b></a> · <a href="#custom-themes"><b>Custom Themes</b></a><br><sub><a href="README.md">English</a> · <a href="README_CN.md">简体中文</a></sub></p>
 
 <p align="center">
-  <img src="assets/demo-preview.gif" alt="Antigravity Themes live preview demo" width="88%">
+  <a href="https://akelabs.github.io/antigravity-themes/">
+    <img src="assets/demo-preview.gif" alt="Antigravity Themes live preview demo" width="88%">
+  </a><br>
+  <sub><a href="https://akelabs.github.io/antigravity-themes/">Click the demo above to launch the interactive browser simulator →</a></sub>
 </p>
 
 ---
